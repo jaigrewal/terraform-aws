@@ -1,0 +1,21 @@
+aws_region  = "us-east-1"
+bucket_name = "my-unique-bucket-name-123"  # must be globally unique
+
+# The file's path inside the bucket
+s3_key = "reports/hello.txt"
+
+# Inline content written into the file
+file_content = "Hello from Terraform!"
+
+# MIME type — common values:
+#   text/plain        → .txt
+#   application/json  → .json
+#   text/csv          → .csv
+#   text/html         → .html
+content_type = "text/plain"
+
+tags = {
+  ManagedBy   = "Terraform"
+  Environment = "dev"
+  Project     = "my-project"
+}
